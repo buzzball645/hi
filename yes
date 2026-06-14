@@ -1,0 +1,9 @@
+import random
+pass = "abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+ask = int(input("how long is the pass"))
+password = " "
+
+for i in range(ask):
+    password += random.choice(pass)
+
+print(password)
